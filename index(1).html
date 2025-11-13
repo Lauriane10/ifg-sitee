@@ -1,0 +1,236 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>IFG — International Finance Groupe</title>
+  <meta name="description" content="IFG - Prêts en ligne internationaux, sécurisés et accessibles partout dans le monde." />
+  <style>
+    * { box-sizing: border-box; }
+    html, body {
+      height: 100%;
+      margin: 0;
+      font-family: 'Poppins', Arial, sans-serif;
+      color: #1d2d44;
+      background: url('https://images.unsplash.com/photo-1565514027090-4732291d5d5d?auto=format&fit=crop&w=1600&q=80') no-repeat center center fixed;
+      background-size: cover;
+    }
+    header {
+      background: linear-gradient(90deg, rgba(11,118,198,0.95), rgba(0,180,150,0.9));
+      color: white;
+      padding: 40px 20px;
+      text-align: center;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    }
+    header h1 {
+      margin: 0;
+      font-size: 32px;
+      letter-spacing: 1px;
+      text-transform: uppercase;
+    }
+    header .tag {
+      font-size: 16px;
+      margin-top: 8px;
+      color: #dff6ff;
+      font-weight: 300;
+    }
+    .symbols {
+      display: flex;
+      justify-content: center;
+      gap: 30px;
+      background: rgba(255,255,255,0.9);
+      padding: 20px 0;
+      font-size: 42px;
+      color: #0b76c6;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+    }
+    .symbols span {
+      background: white;
+      border-radius: 50%;
+      width: 70px;
+      height: 70px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-weight: 700;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+      transition: transform 0.3s ease;
+    }
+    .symbols span:hover {
+      transform: scale(1.1);
+      background: #e6f4ff;
+    }
+    main {
+      background: rgba(255,255,255,0.9);
+      margin: 40px auto;
+      padding: 30px 25px;
+      max-width: 1000px;
+      border-radius: 12px;
+      box-shadow: 0 6px 18px rgba(0,0,0,0.1);
+    }
+    h2 {
+      color: #0b76c6;
+      border-bottom: 2px solid #0b76c6;
+      display: inline-block;
+      padding-bottom: 4px;
+    }
+    p {
+      font-size: 16px;
+      line-height: 1.6;
+      margin-top: 10px;
+    }
+    .btn {
+      background: #0b76c6;
+      color: white;
+      padding: 12px 20px;
+      border-radius: 8px;
+      text-decoration: none;
+      font-weight: 600;
+      transition: 0.3s;
+      border: none;
+      display: inline-block;
+      margin-top: 15px;
+    }
+    .btn:hover {
+      background: #009e8f;
+      transform: scale(1.05);
+    }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin-top: 20px;
+      background: white;
+      border-radius: 10px;
+      overflow: hidden;
+    }
+    th, td {
+      padding: 14px 10px;
+      text-align: left;
+    }
+    th {
+      background: #0b76c6;
+      color: white;
+      text-transform: uppercase;
+      font-size: 14px;
+    }
+    tr:nth-child(even) {
+      background-color: #f2f8fc;
+    }
+    tr:hover {
+      background-color: #e1f5ff;
+      transition: 0.2s;
+    }
+    footer {
+      background: #f2f8fc;
+      text-align: center;
+      padding: 20px;
+      font-size: 14px;
+      color: #1d2d44;
+    }
+    select {
+      padding: 8px 12px;
+      border-radius: 6px;
+      border: 1px solid #ccc;
+      margin-left: 8px;
+    }
+    strong, th {
+      text-decoration: underline;
+    }
+    .whatsapp-link {
+      margin-top: 10px;
+      display: block;
+      text-align: center;
+    }
+    .whatsapp-link a {
+      color: #0b76c6;
+      font-weight: 600;
+      text-decoration: none;
+    }
+    .whatsapp-link a:hover {
+      text-decoration: underline;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>IFG — International Finance Groupe</h1>
+    <div class="tag">Prêts en ligne internationaux — Sécurisé • Rapide • Taux compétitifs</div>
+  </header>
+
+  <section class="symbols">
+    <span>€</span>
+    <span>$</span>
+    <span>£</span>
+    <span>¥</span>
+  </section>
+
+  <main>
+    <h2>Bienvenue sur notre plateforme de prêt en ligne</h2>
+    <p><strong>IFG</strong> met à votre disposition une solution de <u>financement simple, rapide et sécurisée</u>, accessible partout dans le monde. Nous offrons des prêts sans garantie à un <u>taux fixe de 10%</u>, adaptés à vos besoins et à votre situation.</p>
+
+    <label for="currency"><strong>Sélectionnez votre devise :</strong></label>
+    <select id="currency">
+      <option value="€">€ — Euro</option>
+      <option value="$">$ — Dollar</option>
+      <option value="£">£ — Livre</option>
+      <option value="¥">¥ — Yen</option>
+    </select>
+
+    <table id="loanTable">
+      <thead>
+        <tr>
+          <th>Montant Emprunté</th>
+          <th>Taux</th>
+          <th>Montant à Rembourser</th>
+          <th>Devise</th>
+          <th>Durée</th>
+        </tr>
+      </thead>
+      <tbody></tbody>
+    </table>
+
+    <a class="btn" id="whatsappBtn" href="https://wa.me/33757751028?text=Bonjour,%20je%20suis%20intéressé%20par%20un%20prêt%20avec%20IFG." target="_blank">Intéressé</a>
+    <div class="whatsapp-link">
+      ou contactez-nous directement sur <a href="https://wa.me/33757751028" target="_blank">WhatsApp</a>.
+    </div>
+  </main>
+
+  <footer>
+    © <span id="year"></span> IFG — International Finance Groupe
+  </footer>
+
+  <script>
+    const loanData = [
+      { principal: 10000, years: 1 },
+      { principal: 20000, years: 2 },
+      { principal: 30000, years: 3 },
+      { principal: 40000, years: 4 },
+      { principal: 50000, years: 5 },
+      { principal: 100000, years: 10 }
+    ];
+
+    const tbody = document.querySelector('#loanTable tbody');
+    const currencySelect = document.getElementById('currency');
+
+    function renderTable(symbol) {
+      tbody.innerHTML = '';
+      loanData.forEach(row => {
+        const repayment = row.principal * 1.10;
+        const tr = document.createElement('tr');
+        tr.innerHTML = `
+          <td>${row.principal.toLocaleString()}</td>
+          <td>10%</td>
+          <td>${repayment.toLocaleString()}</td>
+          <td>${symbol}</td>
+          <td>${row.years} an(s)</td>
+        `;
+        tbody.appendChild(tr);
+      });
+    }
+
+    currencySelect.addEventListener('change', (e) => renderTable(e.target.value));
+    renderTable(currencySelect.value);
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
